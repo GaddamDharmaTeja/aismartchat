@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(6, 182, 212, 0.12), transparent 34rem),
+    linear-gradient(135deg, #eef2f7 0%, #f8fafc 48%, #edf7f8 100%);
+  color: #0f172a;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(6, 182, 212, 0.16), transparent 34rem),
+    linear-gradient(135deg, #020617 0%, #0b1020 46%, #111827 100%);
+  color: #f8fafc;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: #2189d6;
+  color: #ffffff;
+}
+
+.prose pre {
+  border-radius: 0.75rem;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}

@@ -1,0 +1,18 @@
+{
+  "name": "AI Assistant",
+  "short_name": "AI Assistant",
+  "description": "A mobile AI assistant for text, image, and voice questions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#2189d6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
